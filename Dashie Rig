@@ -1047,23 +1047,20 @@ Empyrean = Start({
 		{ MeshId = "18640914129", Names = { "Left Arm", "Right Arm", "Left Leg", "Right Leg" }, Offset = CFrame.identity, TextureId = "18640914168" },--18641142410
 		{ MeshId = "18640914129", Names = { "Right Arm", "Left Arm", "Right Leg", "Left Leg" }, Offset = CFrame.identity, TextureId = "18640914168" },--18641077392
 
-		{ MeshId = "18640901641", Names = { "Left Leg", "Right Leg", "Left Arm", "Right Arm" }, Offset = CFrame.identity, TextureId = "18640901676" },--18641187217
-		{ MeshId = "18640901641", Names = { "Right Leg", "Left Leg", "Right Arm", "Left Arm" }, Offset = CFrame.identity, TextureId = "18640901676" },--18641157833
+		{ MeshId = "18640901641", Names = { "Left Leg", }, Offset =  CFrame.new(-3.15, 0, -1.57) *  CFrame.identity, TextureId = "18640901676" },--18641187217
+		{ MeshId = "87466861208765", Names = { "Right Leg", }, Offset =  CFrame.new(-3.15, 0, -1.57) *  CFrame.identity, TextureId = "93743762984841" },--18641157833
 
-		{ MeshId = "17387586286", Names = { "Left Leg", "Right Leg", "Left Arm", "Right Arm" }, Offset = CFrame.Angles(0, 0, 1.57), TextureId = "17387586304" },--17387616772
-		{ MeshId = "17387586286", Names = { "Right Leg", "Left Leg", "Right Arm", "Left Arm" }, Offset = CFrame.Angles(0, 0, 1.57), TextureId = "17387586304" },--17393641992
+		{ MeshId = "71698744595048", Names = { "Left Leg", }, Offset = CFrame.identity, TextureId = "91426579774685" },--18641157833
+		{ MeshId = "87466861208765", Names = { "Right Leg", }, Offset = CFrame.identity, TextureId = "119191965924009" },--17387616772
 
-		{ MeshId = "3030546036", Names = { "Left Arm", "Left Leg", "Right Arm", "Right Leg" }, Offset = CFrame.Angles(- 1.57, 0, 0), TextureId = "" },
-		{ MeshId = "4324138105", Names = { "Left Arm", "Left Leg", "Right Arm", "Right Leg" }, Offset = CFrame.Angles(- 1.57, 0, 0), TextureId = "" },
+		{ MeshId = "97584715442329", Names = { "Left Arm" , }, Offset =CFrame.identity, TextureId = "90626549277723" },
+		{ MeshId = "114774135028996", Names = { "Right Arm", }, Offset = CFrame.identity, TextureId = "1872452714678" },
 
-		{ Name = "Torso", MeshId = "134126258873927",  TextureId = "106537492205993", Offset = CFrame.identity },
-		{ Name = "Right Arm", MeshId = "114774135028996", TextureId = "71872452714678", Offset = CFrame.identity },
-		{ Name = "Left Arm", MeshId = "97584715442329", TextureId = "90626549277723", Offset = CFrame.identity },
-		{ Name = "Right Leg",MeshId = "77947628997727",  TextureId = "119191965924009", Offset = CFrame.identity },
-		{ Name = "Left Leg", MeshId = "130818169314909", TextureId = "124562857915129", Offset = CFrame.identity },
-		{ Name = "Torso", MeshId = "117638413308699",  TextureId = "93571337848440", Offset = CFrame.new(-3.15, 0, -1.57) *  CFrame.Angles(Rad(180), 0, Rad(180)) },
-		{ Name = "Right Leg",MeshId = "87466861208765",  TextureId = "93743762984841", Offset = CFrame.new(-3.15, 0, -1.57) *  CFrame.identity },
-		{ Name = "Left Leg", MeshId = "71698744595048", TextureId = "91426579774685", Offset = CFrame.new(-3.15, 0, -1.57) *  CFrame.identity },
+		{ MeshId = "134126258873927", Name = "Torso", Offset = CFrame.identity, TextureId = "106537492205993" },--18641046146
+		{ MeshId = "117638413308699", Name = "Torso", Offset =  CFrame.new(-3.15, 0, -1.57) *  CFrame.Angles(Rad(180), 0, Rad(180)), TextureId = "93571337848440" },--14255528083
+		{ MeshId = "110684113028749", Name = "Torso", Offset = CFrame.identity, TextureId = "70661572547971" },--138364679836274
+		{ MeshId = "4819720316", Name = "Torso", Offset = CFrame.Angles(0, 0, -0.249), TextureId = "4819722776" },--4819740796
+		{ MeshId = "126825022897778", Name = "Torso", Offset = CFrame.identity, TextureId = "125975972015302" },--95290698984301
 	},
 	ApplyDescription = true,
 	BreakJointsDelay = 0.255,
